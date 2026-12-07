@@ -1,0 +1,112 @@
+@use '../abstracts' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid $color-border;
+
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 4.5rem;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-family: $font-heading;
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: $color-text-main;
+
+    &-icon {
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    &-text span {
+      font-weight: 500;
+      color: $color-primary;
+      display: none;
+
+      @include respond-to('md') {
+        display: inline;
+      }
+    }
+  }
+
+  &__toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+
+    @include respond-to('md') {
+      display: none;
+    }
+
+    span {
+      width: 24px;
+      height: 2px;
+      background-color: $color-text-main;
+      border-radius: 2px;
+    }
+  }
+
+  &__nav {
+    display: none;
+    position: absolute;
+    top: 4.5rem;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-bottom: 1px solid $color-border;
+    box-shadow: $shadow-md;
+
+    &.is-open {
+      display: block;
+    }
+
+    @include respond-to('md') {
+      display: block;
+      position: static;
+      width: auto;
+      padding: 0;
+      border: none;
+      box-shadow: none;
+      background: transparent;
+    }
+  }
+
+  &__menu {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: center;
+
+    @include respond-to('md') {
+      flex-direction: row;
+      gap: 2rem;
+    }
+
+    a:not(.btn) {
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: $color-text-muted;
+      transition: color 0.2s;
+
+      &:hover {
+        color: $color-primary;
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+// Colores de marca (Gama Violetas & Lilas)
+$color-primary: #6d28d9;       // Violeta vibrante pero profesional (botones, acentos)
+$color-primary-dark: #4c1d95;  // Violeta profundo (hover, detalles)
+$color-primary-light: #ede9fe; // Lila suave (badges, tarjetas destacadas, fondos)
+$color-accent-lila: #a78bfa;   // Lila medio (bordes sutiles, iconos)
+
+// Neutros y Fondos
+$color-bg-main: #ffffff;
+$color-bg-alt: #faf8ff;        // Blanco con un toque sutil de lila para alternar secciones
+$color-text-main: #1e1b4b;     // Índigo muy oscuro (mejor contraste y armonía que el negro puro)
+$color-text-muted: #4b5563;    // Gris neutro para párrafos secundarios
+$color-border: #e5e7eb;
+
+// Acción WhatsApp
+$color-whatsapp: #16a34a;
+$color-whatsapp-dark: #15803d;
+
+// Tipografía
+$font-heading: 'Plus Jakarta Sans', sans-serif;
+$font-body: 'Inter', sans-serif;
+
+// Espaciados y Contenedor
+$container-max: 1120px;
+$container-padding: 1.5rem;
+$radius-sm: 0.5rem;
+$radius-md: 0.875rem;
+$radius-lg: 1.25rem;
+$radius-full: 9999px;
+
+// Sombras
+$shadow-sm: 0 2px 8px rgba(30, 27, 75, 0.05);
+$shadow-md: 0 10px 25px -5px rgba(109, 40, 217, 0.1);

@@ -1,0 +1,149 @@
+@use '../abstracts' as *;
+
+.hero {
+  padding-block: 4.5rem 5rem;
+  background: radial-gradient(circle at top right, $color-primary-light 0%, #ffffff 55%);
+  text-align: center;
+
+  @include respond-to('md') {
+    padding-block: 6.5rem 7rem;
+  }
+
+  &__container {
+    max-width: 820px;
+  }
+
+  &__badge {
+    display: inline-block;
+    background-color: $color-primary-light;
+    color: $color-primary-dark;
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 0.4rem 1rem;
+    border-radius: $radius-full;
+    margin-bottom: 1.5rem;
+  }
+
+  &__title {
+    font-size: clamp(2.1rem, 5vw, 3.35rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.25rem;
+  }
+
+  &__subtitle {
+    font-size: clamp(1.05rem, 2vw, 1.2rem);
+    color: $color-text-muted;
+    max-width: 640px;
+    margin: 0 auto 2.25rem;
+  }
+
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+
+    @include respond-to('md') {
+      flex-direction: row;
+    }
+  }
+}
+
+// Secciones Diferenciales, Proceso y CTA Final
+.benefits__grid {
+  display: grid;
+  gap: 2rem;
+
+  @include respond-to('md') {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.benefit-item {
+  padding: 1.5rem;
+  border-left: 3px solid $color-accent-lila;
+  background-color: $color-bg-alt;
+  border-radius: 0 $radius-md $radius-md 0;
+
+  h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: $color-text-muted;
+    font-size: 0.95rem;
+  }
+}
+
+.process__steps {
+  display: grid;
+  gap: 2rem;
+
+  @include respond-to('md') {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include respond-to('lg') {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.process__step {
+  text-align: center;
+  padding: 1.5rem 1rem;
+
+  h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: $color-text-muted;
+    font-size: 0.9rem;
+  }
+}
+
+.process__number {
+  @include flex-center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin: 0 auto 1rem;
+  background-color: $color-primary;
+  color: #ffffff;
+  font-family: $font-heading;
+  font-weight: 800;
+  border-radius: $radius-full;
+}
+
+.cta {
+  background: linear-gradient(135deg, $color-primary-dark 0%, $color-primary 100%);
+  color: #ffffff;
+  text-align: center;
+
+  &__container {
+    max-width: 680px;
+  }
+
+  &__title {
+    color: #ffffff;
+    font-size: clamp(1.75rem, 3.5vw, 2.4rem);
+    margin-bottom: 1rem;
+  }
+
+  &__text {
+    color: $color-primary-light;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+  }
+
+  .btn--primary {
+    background-color: #ffffff;
+    color: $color-primary-dark;
+
+    &:hover {
+      background-color: $color-primary-light;
+    }
+  }
+}

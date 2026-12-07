@@ -3,10 +3,384 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>María Fernanda | Desarrollo Web a Medida</title>
+    <meta
+      name="description"
+      content="Desarrollo de páginas web rápidas, modernas y a medida para emprendedores y negocios. Catálogos con pedidos por WhatsApp, landing pages y sitios institucionales."
+    />
+    <title>María Fernanda | Desarrollo Web a Medida para Negocios</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="/src/scss/main.scss" />
   </head>
   <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container header__container">
+        <a href="#" class="header__logo">
+          <img
+            src="/favicon.svg"
+            alt="Logo María Fernanda"
+            class="header__logo-icon"
+            width="36"
+            height="36"
+          />
+          <span class="header__logo-text">
+            María Fernanda <span>| Desarrollo Web</span>
+          </span>
+        </a>
+
+        <button
+          class="header__toggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="header__nav">
+          <ul class="header__menu">
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#proceso">Cómo trabajo</a></li>
+            <li>
+              <a
+                href="#"
+                class="btn btn--primary btn--sm"
+                data-whatsapp="Hola María Fernanda, te escribo desde tu web. Quiero consultar por una página para mi negocio."
+              >
+                Hablemos
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero__container">
+          <span class="hero__badge">Desarrollo web freelance • Buenos Aires</span>
+          <h1 class="hero__title">
+            Páginas web rápidas y a medida para negocios que quieren vender más
+          </h1>
+          <p class="hero__subtitle">
+            Diseño y programo sitios web modernos, optimizados para celulares y
+            conectados directo a tu WhatsApp. Sin plantillas pesadas ni costos
+            mensuales ocultos.
+          </p>
+          <div class="hero__actions">
+            <a
+              href="#"
+              class="btn btn--primary"
+              data-whatsapp="Hola María Fernanda, me gustaría pedir presupuesto para una página web."
+            >
+              Consultá por tu web en WhatsApp
+            </a>
+            <a href="#proyectos" class="btn btn--outline">Ver trabajos reales</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICIOS -->
+      <section id="servicios" class="services section">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Soluciones pensadas para tu negocio</h2>
+            <p class="section__description">
+              Elegí el formato que mejor se adapta a lo que hoy necesitás mostrar o vender.
+            </p>
+          </div>
+
+          <div class="services__grid">
+            <!-- Servicio 1 -->
+            <article class="card service-card">
+              <h3 class="card__title">Landing Page de Ventas</h3>
+              <p class="card__text">
+                Una página enfocada en un objetivo claro: presentar tu servicio,
+                producto estrella o promoción y convertir visitas en consultas
+                directas a tu WhatsApp.
+              </p>
+              <ul class="card__list">
+                <li>Carga ultra rápida en celulares</li>
+                <li>Diseño claro y persuasivo</li>
+                <li>Ideal para campañas de Instagram o Google</li>
+              </ul>
+              <a
+                href="#"
+                class="btn btn--outline btn--full"
+                data-whatsapp="Hola María Fernanda, me interesa consultar por una Landing Page para mi negocio."
+              >
+                Consultar por Landing Page
+              </a>
+            </article>
+
+            <!-- Servicio 2 (Destacado) -->
+            <article class="card service-card service-card--featured">
+              <span class="card__tag">Más elegido por emprendedores</span>
+              <h3 class="card__title">Catálogo con Pedidos por WhatsApp</h3>
+              <p class="card__text">
+                Mostrá tus productos con fotos, precios y variantes. Tus clientes
+                arman su carrito en la web y vos recibís el pedido listo y
+                detallado en tu WhatsApp.
+              </p>
+              <ul class="card__list">
+                <li>Sin comisiones por venta</li>
+                <li>Carrito intuitivo y fácil de usar</li>
+                <li>Cierre de compra en 1 clic</li>
+              </ul>
+              <a
+                href="#"
+                class="btn btn--primary btn--full"
+                data-whatsapp="Hola María Fernanda, quiero información sobre un Catálogo Online con pedidos por WhatsApp."
+              >
+                Quiero mi catálogo online
+              </a>
+            </article>
+
+            <!-- Servicio 3 -->
+            <article class="card service-card">
+              <h3 class="card__title">Sitio Web Institucional</h3>
+              <p class="card__text">
+                Para marcas, estudios o comercios que necesitan transmitir
+                solidez y profesionalismo con múltiples secciones, galerías de
+                trabajos, ubicaciones y contacto.
+              </p>
+              <ul class="card__list">
+                <li>Estructura multipágina ordenada</li>
+                <li>Imagen profesional y 100% adaptable</li>
+                <li>Optimizado para aparecer en Google</li>
+              </ul>
+              <a
+                href="#"
+                class="btn btn--outline btn--full"
+                data-whatsapp="Hola María Fernanda, me interesa armar un Sitio Web Institucional."
+              >
+                Consultar por Sitio Web
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROYECTOS REALES -->
+      <section id="proyectos" class="projects section section--alt">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Proyectos realizados</h2>
+            <p class="section__description">
+              Casos reales diseñados y programados a medida, listos para funcionar en cualquier dispositivo.
+            </p>
+          </div>
+
+          <div class="projects__grid">
+            <!-- Proyecto 1: Iupi Snacks -->
+            <article class="card project-card">
+              <div class="project-card__image">
+                <!-- Reemplazar con captura real optimizada en WebP -->
+                <img
+                  src="/src/assets/img/proyecto-iupi.webp"
+                  alt="Tienda online Iupi Snacks Ricos y Saludables"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-card__content">
+                <span class="project-card__category">E-commerce & Pedidos por WhatsApp</span>
+                <h3 class="card__title">Iupi Snacks Ricos y Saludables</h3>
+                <p class="card__text">
+                  Tienda online en producción para emprendimiento gastronómico.
+                  Catálogo visual categorizado, carrito de compras dinámico y
+                  envío automático del pedido armado al WhatsApp del negocio.
+                </p>
+                <div class="project-card__links">
+                  <a
+                    href="https://iupisnaksricosysaludables.com.ar"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--primary btn--sm"
+                  >
+                    Ver sitio en vivo
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Proyecto 2: Multisite Institucional -->
+            <article class="card project-card">
+              <div class="project-card__image">
+                <img
+                  src="/src/assets/img/proyecto-multisite.webp"
+                  alt="Sitio web institucional multipágina desarrollado a medida"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-card__content">
+                <span class="project-card__category">Sitio Web Institucional Multipágina</span>
+                <h3 class="card__title">Portal Institucional & Academia</h3>
+                <p class="card__text">
+                  Sitio web completo en español con múltiples secciones internas:
+                  presentación institucional, catálogo de programas, blog de
+                  novedades y formulario de contacto, totalmente adaptable a celulares.
+                </p>
+                <div class="project-card__links">
+                  <a
+                    href="https://mariafernandamamone.github.io/ConquerBlocks-Website"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--outline btn--sm"
+                  >
+                    Ver sitio completo
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIFERENCIALES -->
+      <section class="benefits section">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">¿Por qué elegir una web a medida?</h2>
+            <p class="section__description">
+              A diferencia de las plataformas genéricas o plantillas pesadas, tu web se construye limpia desde cero.
+            </p>
+          </div>
+
+          <div class="benefits__grid">
+            <div class="benefit-item">
+              <h3>Velocidad real</h3>
+              <p>
+                Tus clientes no esperan. Una web liviana carga al instante
+                incluso con datos móviles, evitando que abandonen antes de ver lo que ofrecés.
+              </p>
+            </div>
+            <div class="benefit-item">
+              <h3>Pensada para celulares</h3>
+              <p>
+                Más del 80% de tus visitas entran desde el teléfono. Cada botón,
+                foto y texto se adapta perfecto a cualquier pantalla.
+              </p>
+            </div>
+            <div class="benefit-item">
+              <h3>Sin mantenimiento complejo</h3>
+              <p>
+                Al no depender de decenas de plugins externos, tu web no se
+                desconfigura ni requiere abonos técnicos mensuales para seguir andando.
+              </p>
+            </div>
+            <div class="benefit-item">
+              <h3>Trato directo y claro</h3>
+              <p>
+                Hablás directamente conmigo de principio a fin, sin intermediarios
+                ni vueltas técnicas. Te acompaño hasta que tu web esté publicada.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CÓMO TRABAJO -->
+      <section id="proceso" class="process section section--alt">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">¿Cómo trabajamos?</h2>
+            <p class="section__description">
+              Un proceso simple y transparente para que tengas tu web lista sin complicaciones.
+            </p>
+          </div>
+
+          <ol class="process__steps">
+            <li class="process__step">
+              <span class="process__number">1</span>
+              <h3>Charla inicial</h3>
+              <p>Me contás por WhatsApp sobre tu proyecto, qué vendés y qué necesitás lograr.</p>
+            </li>
+            <li class="process__step">
+              <span class="process__number">2</span>
+              <h3>Propuesta clara</h3>
+              <p>Definimos las secciones de tu web, tiempos de entrega y presupuesto cerrado.</p>
+            </li>
+            <li class="process__step">
+              <span class="process__number">3</span>
+              <h3>Diseño y armado</h3>
+              <p>Construyo tu sitio a medida y te comparto avances reales para que puedas revisarlo.</p>
+            </li>
+            <li class="process__step">
+              <span class="process__number">4</span>
+              <h3>Lanzamiento</h3>
+              <p>Conectamos tu dominio y dejamos tu página online lista para compartir con tus clientes.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- CTA FINAL -->
+      <section class="cta section">
+        <div class="container cta__container">
+          <h2 class="cta__title">¿Le damos presencia profesional a tu negocio?</h2>
+          <p class="cta__text">
+            Escribime sin compromiso, contame tu idea y vemos cuál es la mejor opción para vos.
+          </p>
+          <a
+            href="#"
+            class="btn btn--primary btn--lg"
+            data-whatsapp="Hola María Fernanda, vi tu portfolio y quiero consultar para hacer mi página web."
+          >
+            Escribime por WhatsApp
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer__container">
+        <div class="footer__info">
+          <p class="footer__brand">María Fernanda Mamone</p>
+          <p class="footer__location">Desarrollo Web Frontend • Buenos Aires, Argentina</p>
+        </div>
+
+        <div class="footer__links">
+          <a
+            href="#"
+            data-whatsapp="Hola María Fernanda, te escribo desde el pie de página de tu web."
+          >
+            WhatsApp
+          </a>
+          <a
+            href="https://www.linkedin.com/in/mfmamone"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+          <a
+            href="https://github.com/mariafernandamamone"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://t.me/mfmamone"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Telegram
+          </a>
+        </div>
+      </div>
+    </footer>
+
     <script type="module" src="/src/js/main.js"></script>
   </body>
 </html>

@@ -1,0 +1,50 @@
+@use '../abstracts' as *;
+
+.footer {
+  background-color: $color-text-main;
+  color: #ffffff;
+  padding-block: 3rem;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;
+    text-align: center;
+
+    @include respond-to('md') {
+      flex-direction: row;
+      justify-content: space-between;
+      text-align: left;
+    }
+  }
+
+  &__brand {
+    font-family: $font-heading;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+  }
+
+  &__location {
+    font-size: 0.9rem;
+    color: $color-accent-lila;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+
+    a {
+      font-size: 0.95rem;
+      color: #e5e7eb;
+      transition: color 0.2s;
+
+      &:hover {
+        color: $color-accent-lila;
+      }
+    }
+  }
+}
